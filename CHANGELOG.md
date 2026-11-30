@@ -9,6 +9,14 @@
 
 <!-- towncrier release notes start -->
 
+## 2.1.1 (2026-11-30)
+
+
+### Bug fixes:
+
+- Preserve the original query string when redirecting an unauthorized request to OIDC login.
+  @ale-rt [#106](https://github.com/collective/pas.plugins.oidc/issues/106)
+
 ## 2.1.0 (2026-11-10)
 
 
